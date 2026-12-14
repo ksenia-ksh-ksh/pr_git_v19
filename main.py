@@ -10,4 +10,4 @@ if __name__ == "__main__":
     print(f"Max number: {res}")
 
     diff = find_min_max_diff(numbers)
-    print(f"Min-max difference: {diff}")
+    print(f"[INFO] MAX_VALUE = {res}")
